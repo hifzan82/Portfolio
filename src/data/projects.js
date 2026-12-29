@@ -20,7 +20,7 @@ export const projects = [
       'Rule-based remediation suggestions',
     ],
     githubUrl: null,
-    liveUrl: null,
+    liveUrl: 'https://accesslens-hifzan.netlify.app/',
     thumbnailType: 'accesslens',
   },
   {
