@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#FAFBFC"/>
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#grid)" opacity="0.65"/>
+  <rect x="64" y="64" width="1072" height="502" rx="24" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="120" y="132" width="84" height="84" rx="18" fill="#0F2544"/>
+  <text x="162" y="177" dominant-baseline="middle" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-weight="700" font-size="32" letter-spacing="-0.03em">MH</text>
+  <text x="120" y="295" fill="#0F2544" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-weight="700" font-size="64" letter-spacing="-0.03em">Mohd Hifzan</text>
+  <text x="120" y="352" fill="#1D4ED8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-weight="600" font-size="28">Computer Science Engineering Student  •  Aspiring Software Engineer</text>
+  <text x="120" y="420" fill="#475569" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-weight="400" font-size="24">Graphic Era Hill University, Bhimtal  •  CGPA: 8.59/10</text>
+  <rect x="120" y="468" width="380" height="44" rx="22" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="310" y="492" dominant-baseline="middle" text-anchor="middle" fill="#1E3A8A" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-weight="600" font-size="18">2nd Place – GRAPHITE '26 Hackathon</text>
+</svg>

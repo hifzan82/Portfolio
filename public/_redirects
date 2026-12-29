@@ -1,0 +1,3 @@
+# Fallback for SPA routing on Netlify so /resume and 404 routes work cleanly.
+# Note: /resume/Mohd_Hifzan_Resume.pdf is served directly when the file exists.
+/*  /index.html  200
